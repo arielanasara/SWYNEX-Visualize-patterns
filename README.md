@@ -37,6 +37,21 @@ input/practice-data3.csv + input/normalized_counts.csv (Task 02) → checks → 
 
 These are descriptions of this file only. They do not show that `condition` causes a change in expression.
 
+## Summary by gene
+
+Medians are log2(CPM + 1). Difference is comparison minus control.
+
+| Gene | n control | n comparison | Median control | Median comparison | Difference |
+|---|---|---|---|---|---|
+| GENE-001 | 9 | 11 | 12.80 | 13.19 | +0.39 |
+| GENE-002 | 10 | 10 | 12.61 | 13.09 | +0.48 |
+| GENE-003 | 15 | 5 | 12.34 | 12.56 | +0.22 |
+| GENE-004 | 11 | 9 | 13.84 | 12.55 | -1.29 |
+| GENE-005 | 11 | 9 | 12.89 | 13.41 | +0.52 |
+| GENE-006 | 9 | 11 | 13.50 | 13.10 | -0.39 |
+| GENE-007 | 11 | 9 | 13.46 | 13.06 | -0.40 |
+| GENE-008 | 9 | 11 | 12.70 | 13.07 | +0.37 |
+
 ## Plots
 
 ![Expression by condition, all genes pooled](output/01_by_condition.png)
