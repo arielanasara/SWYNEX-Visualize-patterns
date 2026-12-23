@@ -1,0 +1,2 @@
+sample_id,gene_id,condition,raw_count,library_size
+S1,G1,treated,5,1000

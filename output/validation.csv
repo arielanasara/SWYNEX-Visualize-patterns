@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: every row is plotted,160 points,160 points,PASS,output/01_by_condition.png
+T02a,Empty input (header only),rejected: no data rows,rejected: no data rows,PASS,tests/T02a.csv
+T02b,Missing raw_count,rejected: missing value,rejected: missing value,PASS,tests/T02b.csv
+T03,Constraint: unknown condition,rejected: unknown condition,rejected: unknown condition,PASS,tests/T03.csv
+T04,Group sizes match the original file,"{'comparison': 75, 'control': 85}","{'comparison': 75, 'control': 85}",PASS,output/01_by_condition.png
